@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        label {
+            display: inline-block;
+            width: 150px;
+        }
+        
+    </style>
+</head>
+<body>
+    <form action="submit" method="GET">
+        <div>
+            <label for="name">Họ và tên:</label>
+            <input type="text" name="name" id="name" value="Đỗ Minh Đặng">
+        </div>
+        <br/>
+        <div>
+            <label for="dob">Ngày sinh:</label>
+            <input type="date" name="dob" id="dob" value="09/09/2009">
+        </div>
+        <br/>
+        <div>
+            <span>Giới tính:</span>
+            <input type="radio" name="Gen" id="Nam">
+            <label for="Nam">Nam</label>
+            <input type="radio" name="Gen" id="Nữ">
+            <label for="Nữ">Nữ</label>
+        </div>
+        <br/>
+        <div>
+            <label for="cccd">Số căn cước công dân:</label>
+            <input type="tel" pattern="" >
+        </div>
+        <div>
+            <label for="daygive">Ngày cấp:</label>
+            <input type="date" name="daygive" id="daygive" value="12/12/2007">
+        </div>
+        <div>
+            <label for="place">Nơi cấp:</label>
+            <input type="text" value="Cục cảnh sát" name="place" id="place">
+        </div>
+        <div>
+            <label for="Phone">Số điện thoại:</label>
+            <input type="tel" name="Phone" id="Phone" value="0939584584" pattern="^\+?\d{10,15}$" placeholder="Ví dụ: +84901234567 hoặc 0901234567">
+        </div>
+        <div>
+            <label for="Email">Email</label>
+            <input type="email" name="Email" id="Email" value="adfs@gmail.com">
+
+        </div>
+        <div>
+            <label for="placenow">Địa chỉ thường trú:</label>
+            <textarea name="placenow" id="placenow">
+
+            </textarea>
+        </div>
+        <div>
+            <label for="placetemp">Địa chỉ tạm trú:</label>
+            <textarea name="placetemp" id="placetemp">
+
+            </textarea>
+        </div>
+        <div>
+            <span>Loại căn cước công dân:</span>
+            <select name="cccd" id="cccd">
+                <option value="">Vui lòng chọn
+                </option>
+                <option value="new">Căn cước công dân mới</option>
+                <option value="old">Căn cước công dân cũ</option>
+            </select>
+        </div>
+        <div>
+            <label for="dantoc">Dân tộc</label>
+            <input type="text" value="dantoc" id="dantoc" name="dantoc">
+        </div>
+        <div>
+            <label for="tongiao">Tôn giáo:</label>
+            <input type="text" name="tongiao" id="tongiao" value="Kinh">
+        </div>
+        <div>
+            <label for="country">Quốc tịch:</label>
+            <input type="text" name="country" id="country" value="Việt Nam">
+        </div>
+        <div>
+            <label for="nameparent">Họ tên Cha/Mẹ</label>
+            <input type="text" name="nameparent" id="nameparent">
+        </div>
+        <div>
+            <label for="parent">Số CCCD cha/mẹ</label>
+            <input type="text" name="parent" id="parent">
+        </div>
+        <div>
+            <label for="city">Chọn tỉnh/thành phố</label>
+            <select name="city" id="city">
+                <option value="">Chọn tỉnh/Thành phố</option>
+                <option value="dn">Đồng Nai</option>
+                <option value="hcm">Hồ Chí Minh</option>
+                <option value="hn">Hà Nội</option>
+                <option value="nt">Nha Trang</option>
+            </select>
+        </div>
+        <div>
+            <button type="submit">Gửi thông tin</button>
+        </div>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        label {
+            display: inline-block;
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <form action="submit" method="GET">
+        <div>
+            <label for="name">Họ và tên:</label>
+            <input type="text" name="name" id="name" value="Đỗ Minh Đặng">
+        </div>
+        <br/>
+        <div>
+            <label for="dob">Ngày sinh:</label>
+            <input type="date" name="dob" id="dob" value="09/09/2009">
+        </div>
+        <br/>
+        <div>
+            <span>Giới tính:</span>
+            <input type="radio" name="Gen" id="Nam">
+            <label for="Nam">Nam</label>
+            <input type="radio" name="Gen" id="Nữ">
+            <label for="Nữ">Nữ</label>
+        </div>
+        <br/>
+        <div>
+            <label for="Phone">Số điện thoại:</label>
+            <input type="tel" name="Phone" id="Phone" value="0939584584" pattern="^\+?\d{10,15}$" placeholder="Ví dụ: +84901234567 hoặc 0901234567">
+        </div>
+        <div>
+            <label for="Email">Email</label>
+            <input type="email" name="Email" id="Email" value="adfs@gmail.com">
+
+        </div>
+        <div>
+            <label for="place">Địa chỉ:</label>
+           <textarea name="place" id="place">
+
+           </textarea>
+        </div>
+        <div>
+            <label for="rule">Vai trò trong nhóm:</label>
+            <select name="rule" id="rule">
+                <option value="">Chọn vai trò</option>
+                <option value="tv">Thành viên</option>
+                <option value="pn">Phó nhóm</option>
+                <option value="tn">Trưởng nhóm</option>
+            </select>
+        </div>
+        <div>
+            <label for="hobbies">sở thích:</label>
+            <input type="text" name="hobbies" id="hobbies" >
+        </div>
+        <div>
+            <label for="skill">Kỹ năng</label>
+            <textarea name="skill" id="skill" cols="40 " rows="3">
+
+            </textarea>
+        </div>
+        <div>
+            <span>Thời gian rãnh:</span>
+            <input type="checkbox" name="freetime" id="Sáng">
+            <label for="Sáng">Sáng</label>
+            <input type="checkbox" name="freetime" id="Trưa">
+            <label for="Trưa">Trưa</label>
+            <input type="checkbox" name="freetime" id="Chiều">
+            <label for="Chiều">Chiều</label>
+            <input type="checkbox" name="freetime" id="Tối">
+            <label for="Tối">Tối</label>
+        </div>
+        <div>
+            <label for="reason">Lý do tham gia:</label>
+            <textarea name="reason" id="reason">
+
+            </textarea>
+        </div>
+        <div>
+            <label for="color">Màu yêu thích:</label>
+            <input type="color" name="color" id="color">
+        </div>
+        <div>
+            <span>Đăng ký nhận bản tin:</span>
+            <input type="checkbox" name="recive" id="recive">
+            <label for="recive">Có</label>
+        </div>
+        <div>
+            <label for="">Nhận thông báo qua email:</label>
+            <input type="radio" name="nhan" id="yes" >
+            <label for="yes">Email</label>
+            <input type="radio" name="nhan" id="no">
+            <label for="no">SMS</label>
+        </div>
+        <div>
+            <button type="submit">Đăng ký thành viên</button>
+        </div>
+
+    </form>
+</body>
+</html>

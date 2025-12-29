@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <thead>
+        <h1>Đăng ký sinh viên mới</h1>
+    </thead>
+    <form action="submit" method="POST">
+        <div>
+            <label for="username">Họ và tên:</label>
+            <input type="text" name="username" id="username" value="username">
+        </div>
+        <br/>
+        <div>
+            <label for="date">Ngày sinh đầy đủ:</label>
+            <input type="date" name="date" id="date" value="Dob">
+        </div>
+        <br/>
+        <div>
+            <label for="">Tháng và năm nhập học </label>
+            <input type="month" value="Tháng và Năm">
+        </div>
+        <br/>
+        <div>
+            <label for="time">Thời gian học:</label>
+            <input type="time" id="time" value="00:00:00">
+        </div>
+        <br/>
+        <div>
+            <label>Giới tính</label>
+            <input type="radio" name="Gener" id="Nam" value="nam">
+            <label for="Nam">Nam</label>
+            <input type="radio" name="Gener" id="Nữ" value="nữ">
+            <label for="Nữ">Nữ</label>
+            <input type="radio" name="Gener" id="Khác" value="khác">
+            <label for="Khác">Khác</label>
+        </div>
+        <br/>
+        <div>
+            <label for="email">Email sinh viên:</label>
+            <input type="email" id="email" value="sfsf@gmail.com">
+        </div>
+        <br/>
+        <div>
+            <label for="pass">Mật khẩu:</label>
+            <input type="password" id="pass" value="Do123@sfsf">
+        </div>
+        <br/>
+        <div>
+            <label for="Goal">Mục tiêu học tập:</label>
+            <textarea name="" id="Goal">
+
+
+            </textarea>
+        </div>
+        <br/>
+        <div>
+            <select name="City" id="city">
+                <option value="hn">Hà Nội</option>
+                <option value="hcm">Hồ Chí Minh</option>
+                <option value="nh">Nha Trang</option>
+            </select>
+        </div>
+        <br/>
+        <div>
+            <label for="ảnh">Ảnh thẻ sinh viên</label>
+            <input type="file" id="ảnh"  name="ảnh">
+        </div>
+        <br/>
+        <div>
+            <label for="Subject">Môn học tôi yêu thích:</label>
+           <input type="checkbox" name="math" id="Subject">
+           <label for="Subject">Toán học </label>
+           <input type="checkbox" name="IT" id="IT">
+           <label for="ID">Lập trình</label>
+           <input type="checkbox" name="English" id="English">
+           <label for="English">Tiếng anh</label>
+           <input type="checkbox" name="vl" id="vl">
+           <label for="vl">Vật lý</label>
+        </div>
+        <br/>
+        <div>
+            <label for="Progress">Tiến độ học tập:</label>
+            <input type="range" name="Progress" id="Progress">
+        </div>
+        <br/>
+        <div>
+            <label for="Year">Năm đang học:</label>
+            <input type="number">
+        </div>
+        <br/>
+        <div>
+            <label for="search">Tìm kiếm khóa học:</label>
+            <input type="search" name="search" id="search">
+        </div>
+        <br/>
+        <div>
+            <label for="color">Màu sắc yêu thích:</label>
+            <input type="color" name="color" id="color">
+        </div>
+        <br/>
+        <div>
+            <button type="reset">Hủy</button>
+            <button type="reset">Làm mới</button>
+            <button type="submit">Gửi</button>
+        </div>
+
+    </form>
+</body>
+</html>

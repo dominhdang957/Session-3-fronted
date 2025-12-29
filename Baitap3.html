@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="submit" method="POST">
+        <label for="username">Họ và tên:</label>
+        <input type="text" name="username" id="username"><br/>
+        <div>
+            <label for="Email">Email:</label>
+            <input type="email" name="Email" id="Email" value="email">
+        </div>
+        <div>
+            <label for="dob">Ngày sinh:</label>
+            <input type="date" name="đob" id="dob" value="Day of birth">
+        </div>
+        <div>
+            <label >Giới tính:</label>
+            <input type="radio" name="Gener" id="Nam" value="Nam">
+            <label for="Nam">Nam</label>
+            <input type="radio" name="Gener" id="Nữ" value="Nữ">
+            <label for="Nữ">Nữ</label>
+        </div>
+        <div>
+            <label for="">Số điện thoại:</label>
+            <input type="tel" value="Phone" pattern="[0-9]{10}" placeholder="VD:03943849">
+        </div>
+        <div>
+            <label for="">Chuyên nghành:</label>
+            <input type="text" value="Major">
+        </div>
+        <div>
+            <label for="">Năm nhập học:</label>
+            <input type="number">
+        </div>
+        <div>
+            <label for="GPA">Điểm GPA</label>
+            <input type="number" name="GPA" id="GPA">
+        </div>
+        <div>
+            <label for="address">Địa chỉ:</label>
+            <textarea name="address" id="address" rows="10" cols="40">
+
+
+            </textarea>
+        </div>
+        <div>
+            <label for="grade">lớp học:</label>
+            <select name="grade" id="grade">
+                <option value="1">Lớp 1</option>
+                <option value="1">Lớp 2</option>
+                <option value="1">Lớp 3</option>
+                <option value="1">Lớp 4</option>
+                <option value="1">Lớp 5</option>
+                <option value="1">Lớp 6</option>
+                <option value="1">Lớp 7</option>
+                <option value="1">Lớp 8</option>
+                <option value="1">Lớp 9</option>
+                <option value="1">Lớp 10</option>
+                <option value="1">Lớp 11</option>
+                <option value="1">Lớp 12</option>
+            </select>
+        </div>
+        <div>
+            <label for="nhaphoc">Ngày đăng ký học:</label>
+            <input type="datetime-local" name="nhaphoc" id="nhaphoc" value="23/3/2005">
+        </div>
+        <button>Gửi thông tin</button>
+    </form>
+</body>
+</html>

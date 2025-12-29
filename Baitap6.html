@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="submit" method="GET">
+
+        <div>
+            <label for="name">Họ và tên:</label>
+            <input type="text" name="name" id="name" value="Đỗ Minh Đặng">
+        </div>
+        <br/>
+        <div>
+            <label for="dob">Ngày sinh:</label>
+            <input type="date" name="dob" id="dob" value="09/09/2009">
+        </div>
+        <br/>
+        <div>
+            <span>Giới tính:</span>
+            <input type="radio" name="Gen" id="Nam">
+            <label for="Nam">Nam</label>
+            <input type="radio" name="Gen" id="Nữ">
+            <label for="Nữ">Nữ</label>
+        </div>
+        <br/>
+        <div>
+            <label for="Phone">Số điện thoại:</label>
+            <input type="tel" name="Phone" id="Phone" value="0939584584" pattern="^\+?\d{10,15}$" placeholder="Ví dụ: +84901234567 hoặc 0901234567">
+        </div>
+        <div>
+            <label for="Email">Email</label>
+            <input type="email" name="Email" id="Email" value="adfs@gmail.com">
+
+        </div>
+        <div>
+            <label for="company">Tên công ty:</label>
+            <input type="text" name="company" id="company">
+        </div>
+        <div>
+            <label for="rule">Vai trò trong công ty:</label>
+            <select name="rule" id="rule">
+                <option value="">Chọn lựa chọn</option>
+                <option value="gd">Giám đốc điều hành SEO</option>
+                <option value="lc">Lao công</option>
+                <option value="bv">Bảo vệ</option>
+            </select>
+        </div>
+        <div>
+            <label for="size">Quy mô công ty:</label>
+            <select name="size" id="size">
+                <option value="">Chọn lựa chọn
+                </option>
+                <option value="small">Quy mô nhỏ</option>
+                <option value="big">Quy mô lớn</option>
+            </select>
+        </div>
+        <div>
+            <label for="Major">Ngành nghề công ty:</label>
+            <input type="text" name="Major" id="Major">
+        </div>
+        <div>
+            <span>Lý do tham gia CLB
+            </span>
+            <textarea name="reason" id="reason">
+
+            </textarea>
+        </div>
+        <div>
+            <label for="experience">Kinh nghiệm tham gia:</label>
+            <textarea name="experience" id="experience">
+
+            </textarea>
+        </div>
+        <div>
+            <label for="goal">Mục tiêu khi tham gia CLB:</label>
+             <textarea name="goal" id="goal">
+
+             </textarea>
+        </div>
+        <div>
+            <span>Chương trình sự kiên muốn tham gia:</span>
+            <input type="radio" name="programm" id="net">
+            <label for="net">Networking</label>
+            <input type="radio" name="programm" id="work">
+            <label for="work">Workshop</label>
+            <input type="radio" name="programm" id="hoi">
+            <label for="hoi">Hội Thảo</label>
+        </div>
+        <div>
+            <span>Đăng ký nhận bản tin:</span>
+            <input type="checkbox" name="Có" id="yes">
+            <label for="yes">Có</label>
+        </div>
+        <div>
+            <button type="submit">Đăng ký hội viên</button>
+        </div>
+    </form>
+</body>
+</html>
